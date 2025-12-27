@@ -1,0 +1,1 @@
+{"Geography": 4, "Hindi": 4, "Statistics": 7, "English": 8, "Physics": 4, "Maths": 9, "Chemistry": 6}
